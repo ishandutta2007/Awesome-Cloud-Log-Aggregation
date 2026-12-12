@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#111c33"/>
+      <stop offset="100%" stop-color="#091526"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="20%" cy="30%" r="40%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="80%" cy="70%" r="45%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#glow1)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#glow2)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.55">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- Animated Background Log Stream Bars (kept at bottom/sides, low opacity) -->
+  <g opacity="0.35">
+    <rect x="40" y="255" width="140" height="6" rx="3" fill="#38bdf8">
+      <animate attributeName="x" values="-140;1240" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="300" y="270" width="210" height="5" rx="2.5" fill="#818cf8">
+      <animate attributeName="x" values="-210;1240" dur="12s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="100" y="30" width="120" height="5" rx="2.5" fill="#c084fc">
+      <animate attributeName="x" values="1240;-140" dur="11s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="1100" cy="70" r="5" fill="#38bdf8">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="95" cy="220" r="4" fill="#818cf8">
+      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle -->
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="132" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Cloud Log Aggregation
+    </text>
+    <rect x="440" y="150" width="320" height="4" rx="2" fill="url(#accentGrad)"/>
+    <text x="600" y="192" font-size="19" font-weight="500" fill="#cbd5e1">
+      Open-Source Log Engines, Telemetry Pipelines &amp; Enterprise SaaS Platforms
+    </text>
+  </g>
+</svg>
