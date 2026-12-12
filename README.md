@@ -120,9 +120,9 @@ Contributions are welcome! Please follow these guidelines when adding tools:
 
 ## 💖 Support
 
-If this curated directory saved you time or helped you architect a better logging pipeline:
+Thank you for exploring **Awesome Cloud Log Aggregation**! 🙏 If this curated directory saved you time or helped you architect a better logging pipeline:
 - ⭐ **Star this repository** to help others discover it!
 - 🍴 **Fork it** to customize your own observability stack reference.
 - 📢 **Share it** with your DevOps, SRE, and Platform Engineering teams.
 - 👤 **Follow [@ishandutta2007](https://github.com/ishandutta2007)** on GitHub for more curated open-source directories.
-- 💖 **Sponsor** ongoing open-source curation via GitHub Sponsors.
+- ☕ **Buy me a coffee / Sponsor** ongoing open-source curation on the **[GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)**.
